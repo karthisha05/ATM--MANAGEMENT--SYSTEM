@@ -1,5 +1,3 @@
-package com.ATM;
-
 import java.util.Scanner;
 public class Main 
 {
@@ -7,10 +5,12 @@ public class Main
 	{
 
 		Scanner sc = new Scanner(System.in);
-        // Create customer account
-        Account account = new Account("Karthisha", 1234567890L, 7890, 9000.0);
-
-        // Create ATM object
+		String name = IO.readln("Enter Customer Name: ");
+		long accountNumber = Long.parseLong(IO.readln("Enter Account Number: "));
+		double balance = Double.parseDouble(IO.readln("Enter Balance: "));
+        int pin=Integer.parseInt(IO.readln("Enter pin:"));
+        
+		Account account = new Account(name, accountNumber,pin, balance);
         ATM atm = new ATM(account);
 
         System.out.println("Welcome to ATM Banking System");
@@ -128,4 +128,6 @@ public class Main
 		    }
 		}
 			}
-		
+		}
+
+		        
